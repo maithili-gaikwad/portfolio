@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maithili Balaji Gaikwad — Computer Science &amp; Web Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Maithili Balaji Gaikwad — B.E. Computer Science student at Savitribai Phule Pune University, Full-Stack Web Developer, and AI Data Labeling / QA Trainee."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Maithili Gaikwad Home">
+        <span class="brand-mark">MG</span>
+        <span class="brand-text">Maithili<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark and light theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Open to Internships &amp; Entry-Level Software / AI Data Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Maithili Balaji Gaikwad</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science Undergraduate at <strong>Savitribai Phule Pune University</strong>,
+            building practical web applications and ensuring high-precision AI training data.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Pune, Maharashtra
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              B.E. Computer Science (2024–2027)
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a
+              href="https://www.linkedin.com/in/maithili-gaikwad-b1198a347/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+              aria-label="Visit LinkedIn Profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/YOUR-GITHUB-USERNAME"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+              aria-label="Visit GitHub Profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Snapshot Card -->
+        <div class="hero-card-wrap reveal">
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">maithili.profile.json</span>
+            </div>
+
+            <div class="profile-card-body">
+              <div class="avatar-row">
+                <div class="avatar-photo-wrap">
+                  <img
+                    src="profile.jpg"
+                    alt="Maithili Balaji Gaikwad"
+                    class="avatar-photo"
+                  />
+                </div>
+                <div>
+                  <h2 class="card-name">Maithili Gaikwad</h2>
+                  <p class="card-role">Full-Stack Web &amp; AI Data Trainee</p>
+                </div>
+              </div>
+
+              <pre class="code-snippet"><code><span class="c-brace">{</span>
+  <span class="c-key">"degree"</span>: <span class="c-str">"B.E. Computer Science"</span>,
+  <span class="c-key">"university"</span>: <span class="c-str">"SPPU, Pune"</span>,
+  <span class="c-key">"core_stack"</span>: [<span class="c-str">"Java"</span>, <span class="c-str">"Python"</span>, <span class="c-str">"JS"</span>, <span class="c-str">"SQL"</span>],
+  <span class="c-key">"focus"</span>: [<span class="c-str">"Web Dev"</span>, <span class="c-str">"AI Data QA"</span>],
+  <span class="c-key">"hackathon"</span>: <span class="c-str">"Smart India Hackathon"</span>
+<span class="c-brace">}</span></code></pre>
+
+              <div class="stats-grid">
+                <div class="stat-box">
+                  <span class="stat-value">8.70</span>
+                  <span class="stat-label">B.E. CGPA</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-value">89.03%</span>
+                  <span class="stat-label">Diploma</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-value">97.20%</span>
+                  <span class="stat-label">Class 10th</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Bridging Software Engineering &amp; High-Quality AI Data</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I am a detail-oriented Computer Science student currently pursuing my
+              <strong>Bachelor of Engineering (B.E.)</strong> at
+              <strong>Savitribai Phule Pune University</strong> (8.70 CGPA in 3rd year),
+              backed by a strong technical foundation from my
+              <strong>Diploma in Computer Engineering (MSBTE — 89.03%)</strong>.
+            </p>
+            <p>
+              My hands-on journey spans both <strong>Full-Stack Web Development</strong> —
+              building practical platforms like an AI-Powered Payroll System and a Digital
+              Farmer's Market — and <strong>AI Data Operations</strong>, where I served as a
+              Data Labeler &amp; Technical Trainee working on NSL (New Sign Labeler) and
+              RM (Read Marking) validation and classification workflows.
+            </p>
+            <p>
+              I enjoy solving real-world problems with clean code, structured databases, and
+              meticulous quality assurance.
+            </p>
+          </div>
+
+          <div class="highlights-grid reveal">
+            <div class="highlight-card card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3>Web Development</h3>
+              <p>Experience building responsive frontends and database-backed web apps with HTML, CSS, Bootstrap, JavaScript, Java, Python, and SQL.</p>
+            </div>
+
+            <div class="highlight-card card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              </div>
+              <h3>AI Training Data &amp; QA</h3>
+              <p>Hands-on apprenticeship in data annotation, NSL validation, RM classification, basic risk analysis, and precision quality checks.</p>
+            </div>
+
+            <div class="highlight-card card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </div>
+              <h3>Proven Consistency</h3>
+              <p>Smart India Hackathon participant with consistent academic performance across S.S.C. (97.20%), Diploma (89.03%), and B.E. (8.70 CGPA).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-desc">
+            A balanced toolkit across programming languages, web technologies, databases, and AI data quality workflows.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">All Skills</button>
+          <button class="filter-btn" data-filter="languages" type="button" role="tab" aria-selected="false">Languages &amp; Web</button>
+          <button class="filter-btn" data-filter="data-ai" type="button" role="tab" aria-selected="false">AI &amp; Data QA</button>
+          <button class="filter-btn" data-filter="tools" type="button" role="tab" aria-selected="false">Databases &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-group card reveal" data-category="languages">
+            <div class="skill-group-head">
+              <span class="skill-badge">01</span>
+              <h3>Languages &amp; Web</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal" data-category="data-ai">
+            <div class="skill-group-head">
+              <span class="skill-badge">02</span>
+              <h3>AI Data &amp; Quality Assurance</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">Data Annotation</span>
+              <span class="skill-tag">Data Validation</span>
+              <span class="skill-tag">AI Training Data Preparation</span>
+              <span class="skill-tag">Quality Assurance</span>
+              <span class="skill-tag">Risk Analysis (Basic)</span>
+              <span class="skill-tag">Attention to Detail</span>
+              <span class="skill-tag">MS Excel / Google Sheets</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal" data-category="tools">
+            <div class="skill-group-head">
+              <span class="skill-badge">03</span>
+              <h3>Databases</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">Oracle</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal" data-category="tools">
+            <div class="skill-group-head">
+              <span class="skill-badge">04</span>
+              <h3>Developer Tools &amp; OS</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">Visual Studio Code</span>
+              <span class="skill-tag">Eclipse</span>
+              <span class="skill-tag">PyCharm</span>
+              <span class="skill-tag">Sublime Text</span>
+              <span class="skill-tag">Dev C++</span>
+              <span class="skill-tag">Windows</span>
+              <span class="skill-tag">Ubuntu</span>
+              <span class="skill-tag">MS PowerPoint</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal" data-category="languages">
+            <div class="skill-group-head">
+              <span class="skill-badge">05</span>
+              <h3>Core CS &amp; Productivity</h3>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">Object-Oriented Programming</span>
+              <span class="skill-tag">Data Structures &amp; Algorithms</span>
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">ChatGPT / AI Workflows</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">Projects &amp; Applied Systems</h2>
+          <p class="section-desc">
+            Real-world web platforms and AI data quality projects I have built and contributed to. Click any project for full details.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal" data-project="payroll">
+            <div class="project-top">
+              <span class="project-category">AI &amp; HR Automation</span>
+              <span class="project-number">01</span>
+            </div>
+            <h3 class="project-title">AI-Powered Payroll System</h3>
+            <p class="project-summary">
+              An AI-assisted payroll and HR management platform streamlining employee records, attendance, leave tracking, and salary calculation with secure authentication.
+            </p>
+            <ul class="project-bullets">
+              <li>Modules for Employee, Leave, Salary, and Attendance Management</li>
+              <li>Integrated secure user authentication &amp; centralized Document Center</li>
+              <li>Automated HR workflows designed for high data accuracy</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>AI Automation</span>
+                <span>Web Modules</span>
+                <span>Auth</span>
+                <span>SQL</span>
+              </div>
+              <button class="text-btn open-modal-btn" data-project="payroll" type="button">
+                Details &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal" data-project="farmers">
+            <div class="project-top">
+              <span class="project-category">E-Commerce &amp; AgriTech</span>
+              <span class="project-number">02</span>
+            </div>
+            <h3 class="project-title">Digital Farmer’s Market</h3>
+            <p class="project-summary">
+              An online direct-to-consumer agricultural marketplace connecting farmers straight to buyers for fair pricing, transparency, and reduced middleman dependency.
+            </p>
+            <ul class="project-bullets">
+              <li>Product listing, order management, and live inventory tracking</li>
+              <li>Secure payment workflow and user authentication modules</li>
+              <li>Promotes transparent pricing &amp; sustainable farming trade</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>Full-Stack Web</span>
+                <span>Inventory</span>
+                <span>Payments</span>
+                <span>Database</span>
+              </div>
+              <button class="text-btn open-modal-btn" data-project="farmers" type="button">
+                Details &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal" data-project="artofliving">
+            <div class="project-top">
+              <span class="project-category">Web Portal &amp; Admin Panel</span>
+              <span class="project-number">03</span>
+            </div>
+            <h3 class="project-title">Art of Living — Events &amp; Admin Site</h3>
+            <p class="project-summary">
+              A wellness and event discovery website with a dedicated Admin panel to manage yoga and meditation sessions tailored for teenagers and adults.
+            </p>
+            <ul class="project-bullets">
+              <li>Centralized showcase for yoga, meditation, and wellness events</li>
+              <li>Admin dashboard for managing programs and event updates</li>
+              <li>Designed to promote health, stress reduction, and self-confidence</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>HTML/CSS</span>
+                <span>Bootstrap</span>
+                <span>JavaScript</span>
+                <span>Admin UI</span>
+              </div>
+              <button class="text-btn open-modal-btn" data-project="artofliving" type="button">
+                Details &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card reveal" data-project="ai-data">
+            <div class="project-top">
+              <span class="project-category">AI Training Data &amp; QA</span>
+              <span class="project-number">04</span>
+            </div>
+            <h3 class="project-title">NSL &amp; RM Data Validation Workflows</h3>
+            <p class="project-summary">
+              Industry apprenticeship contributions ensuring clean, validated, and accurately classified datasets for machine learning pipelines.
+            </p>
+            <ul class="project-bullets">
+              <li>Executed NSL (New Sign Labeler) data validation and processing</li>
+              <li>Assisted in RM (Read Marking) data classification &amp; quality verification</li>
+              <li>Applied structured QA checks and basic risk analysis for data integrity</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>Data Annotation</span>
+                <span>NSL</span>
+                <span>RM QA</span>
+                <span>Validation</span>
+              </div>
+              <button class="text-btn open-modal-btn" data-project="ai-data" type="button">
+                Details &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Apprenticeship — Data Labeler / Technical Trainee</h3>
+                  <p class="timeline-org">AI Data Operations &amp; Quality Assurance</p>
+                </div>
+                <span class="timeline-date">Dec 2025 – Mar 2026</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Performed <strong>NSL (New Sign Labeler)</strong> data validation and structured processing to prepare reliable AI training datasets.</li>
+                <li>Assisted in <strong>RM (Read Marking)</strong> data classification and multi-stage quality verification.</li>
+                <li>Maintained strict accuracy benchmarks through quality assurance, attention to detail, and basic risk analysis.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Web Development Intern</h3>
+                  <p class="timeline-org">EDUCADD</p>
+                </div>
+                <span class="timeline-date">June 2023 – July 2023</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Completed an intensive summer internship focused on modern web development practices.</li>
+                <li>Built responsive web pages and interactive interfaces using HTML, CSS, Bootstrap, and JavaScript.</li>
+                <li>Strengthened practical debugging, UI layout design, and project delivery skills.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-grid">
+          <div class="edu-card card reveal">
+            <div class="edu-top">
+              <span class="edu-year">2024 – 2027</span>
+              <span class="edu-score">CGPA: 8.70 (3rd Year)</span>
+            </div>
+            <h3>Bachelor of Engineering (B.E.) in Computer Science</h3>
+            <p class="edu-school">Savitribai Phule Pune University (SPPU), Pune</p>
+          </div>
+
+          <div class="edu-card card reveal">
+            <div class="edu-top">
+              <span class="edu-year">2021 – 2024</span>
+              <span class="edu-score">89.03%</span>
+            </div>
+            <h3>Diploma in Computer Engineering (MSBTE)</h3>
+            <p class="edu-school">Government Residential Women’s Polytechnic, Latur</p>
+          </div>
+
+          <div class="edu-card card reveal">
+            <div class="edu-top">
+              <span class="edu-year">2020 – 2021</span>
+              <span class="edu-score">97.20%</span>
+            </div>
+            <h3>S.S.C. Class 10th (Maharashtra Board)</h3>
+            <p class="edu-school">Dr. Shivajiroa Patal Vidyalaya, Halagara</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials &amp; Milestones</span>
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+        </div>
+
+        <div class="cred-layout">
+          <div class="cred-column reveal">
+            <h3 class="sub-heading">Certifications</h3>
+            <div class="cred-list">
+              <div class="cred-item card">
+                <div class="cred-badge">Web</div>
+                <div>
+                  <h4>Full Stack Web Development Training Certificate</h4>
+                  <p>End-to-end web application design and development fundamentals.</p>
+                </div>
+              </div>
+
+              <div class="cred-item card">
+                <div class="cred-badge">Infosys</div>
+                <div>
+                  <h4>Infosys Courses Certificates</h4>
+                  <p>Basics of Python, Java Basics for Beginners (Learn Coding with Java), and Time Management.</p>
+                </div>
+              </div>
+
+              <div class="cred-item card">
+                <div class="cred-badge">VJTech</div>
+                <div>
+                  <h4>VJTech Courses Certificates</h4>
+                  <p>C++ Programming, Java Programming, and Data Structures &amp; Algorithms (DSA).</p>
+                </div>
+              </div>
+
+              <div class="cred-item card">
+                <div class="cred-badge">Be10x</div>
+                <div>
+                  <h4>Python Using AI — 3-Hour Workshop Certificate</h4>
+                  <p>Hands-on workshop applying AI tools to accelerate Python coding workflows.</p>
+                </div>
+              </div>
+
+              <div class="cred-item card">
+                <div class="cred-badge">SIH</div>
+                <div>
+                  <h4>Smart India Hackathon Participation Certificate</h4>
+                  <p>Collaborated on real-world problem solving in India’s premier national hackathon.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cred-column reveal">
+            <h3 class="sub-heading">Key Achievements</h3>
+            <div class="achievement-cards">
+              <div class="ach-card card">
+                <span class="ach-icon" aria-hidden="true">&#127942;</span>
+                <h4>Smart India Hackathon Participant</h4>
+                <p>Competed in the national-level Smart India Hackathon, applying computer science fundamentals to practical innovation challenges.</p>
+              </div>
+
+              <div class="ach-card card">
+                <span class="ach-icon" aria-hidden="true">&#127891;</span>
+                <h4>MSBTE Diploma Distinction (89.03%)</h4>
+                <p>Earned the Diploma in Computer Engineering completion certificate from MSBTE with strong academic standing.</p>
+              </div>
+
+              <div class="ach-card card">
+                <span class="ach-icon" aria-hidden="true">&#128187;</span>
+                <h4>Web Development Internship Completion</h4>
+                <p>Successfully completed the EDUCADD Web Development Internship, delivering practical web projects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Let’s Connect</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-desc">
+            Looking for a dedicated Computer Science intern, junior web developer, or AI data QA trainee? I’d love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-lead">
+              Based in <strong>Pune, Maharashtra</strong>. Feel free to reach out via email, phone, LinkedIn, or GitHub.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:maithiligaikwad822@gmail.com">maithiligaikwad822@gmail.com</a>
+                </div>
+                <button class="copy-btn" id="copyEmailBtn" type="button" data-copy="maithiligaikwad822@gmail.com">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919309386824">+91 9309386824</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/maithili-gaikwad-b1198a347/" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/maithili-gaikwad-b1198a347
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener noreferrer">
+                    github.com/YOUR-GITHUB-USERNAME
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card reveal" id="contactForm">
+            <h3>Send a Quick Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g., Recruiter / Hiring Manager" required />
+            </div>
+            <div class="form-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Internship Opportunity / Project Collaboration" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+            <p class="form-hint">Opens your default email app pre-filled to <code>maithiligaikwad822@gmail.com</code>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Maithili Balaji Gaikwad. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-header">
+        <span class="project-category" id="modalCategory"></span>
+        <button class="icon-btn modal-close" id="modalCloseBtn" type="button" aria-label="Close project details">
+          &times;
+        </button>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription" class="modal-desc"></p>
+      <h4 class="modal-sub">Key Highlights</h4>
+      <ul id="modalHighlights" class="modal-list"></ul>
+      <div id="modalTags" class="tech-pills"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
